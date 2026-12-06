@@ -5,7 +5,7 @@ def add_student(name):
     return name
 
 def calculate_total(marks):
-    return sum(marks)+10
+    return sum(marks)
 
 def calculate_average(marks):
     return sum(marks) / len(marks)
